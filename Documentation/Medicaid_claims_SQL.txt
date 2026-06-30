@@ -1,0 +1,116 @@
+ora_Smart_Claims,0: The connector will run the following statement on the data source: with seq as (
+SELECT /*+ materialize */ DISTINCT B.SEQ_CLAIM_ID
+FROM DW.FACT_CLAIM B 
+INNER JOIN DW.FACT_CLAIM A ON A.SEQ_CLAIM_ID=B.SEQ_CLAIM_ID 
+AND A.claim_type_dim_id in (1,2,6) 
+AND A.Detail_Svc_Date >= to_date(CONCAT('01/01/',EXTRACT(YEAR FROM CURRENT_TIMESTAMP(0)) - 3),'mm/dd/yyyy')
+AND A.DW_UPDATE_DATETIME  >=  to_date('07/07/2024', 'MM/DD/YYYY')
+AND A.DW_Update_Datetime <  CURRENT_TIMESTAMP()
+AND A.COMPANY_DIM_ID in (576)
+INNER JOIN DW.DIM_LINE_OF_BUSINESS D ON A.LINE_OF_BUSINESS_DIM_ID = D.LINE_OF_BUSINESS_DIM_ID
+AND D.LINE_OF_BUSINESS in ('VA80','VA10')
+)
+SELECT
+A.memb_dim_id as Member_Master_Identifier,
+A.Claim_Number as Claim_ID,
+A.Line_Number as Service_Line_Number ,
+A.Prov_Dim_Id ,                   
+A.Att_Prov_Dim_Id ,               
+A.Patient_Status as Discharge_Status_Code,
+B.Medicaid_No as Alternate_ID,
+'MCAID' as Alternate_ID_Type,
+--E.Claim_Status_Desc as Claim_Status,
+WCS.WHOLE_CLAIM_STATUS_DESC as Claim_Status,
+F.Plan_Code as Plan_Number ,
+Case when Length(G.BILL_TYPE) = 4 THEN SUBSTR(BILL_TYPE,2,2)
+ELSE  SUBSTR(BILL_TYPE,1,2) end as Facility_Code_Value,
+case when H.PLACE_OF_SVC_DIM_ID = -1 then NULL else H.Place_of_Svc_Code end as Claim_Place_of_Service_Code,
+substr(G.BILL_TYPE,-1) as Claim_Frequency_Code,
+TO_CHAR(A.Primary_Svc_Date,'YYYYMMDD') as Statement_From,
+TO_CHAR(A.Claim_Thru_Date,'YYYYMMDD')  as Statement_To,
+case when a.admission_date != to_date('9999-09-09', 'YYYY-MM-DD') then TO_CHAR(A.Admission_Date,'YYYYMMDD')||case when a.admit_hour > 0 then lpad(NVL(a.admit_hour,0),2,'0')||'00' else '0000' end else null end as Admission_Date,
+TO_CHAR( A.Claim_Thru_Date,'YYYYMMDD') as Discharge_Date,
+A.Pat_Control_No as Patient_Account_number,
+TO_CHAR( A.Post_Date,'YYYYMMDD')  as Post_Date,
+TO_CHAR( A.Adjud_Date,'YYYYMMDD')  as Claim_Process_Date,
+D.Line_of_Business as User_Defined_1,
+case when claim_type_dim_id = 1 then 'P' Else 'I' End as User_Defined_2,                
+I.Drg_Code as DRG,
+J.SEVERITY_OF_ILLNESS as SEVERITY_OF_ILLNESS ,   
+K.National_Provider_ID as Provider_NPI,
+K.Provider_Id as Provider_Identifier,
+A.DIAGNOSIS_1_DIM_ID,
+A.DIAGNOSIS_2_DIM_ID,
+A.DIAGNOSIS_3_DIM_ID,
+A.DIAGNOSIS_4_DIM_ID,
+A.DIAGNOSIS_5_DIM_ID,
+A.DIAGNOSIS_6_DIM_ID,
+A.DIAGNOSIS_7_DIM_ID,
+A.DIAGNOSIS_8_DIM_ID,
+A.DIAGNOSIS_9_DIM_ID,
+A.DIAGNOSIS_10_DIM_ID,
+A.DIAGNOSIS_11_DIM_ID,
+A.DIAGNOSIS_12_DIM_ID,
+A.DIAGNOSIS_13_DIM_ID,
+A.DIAGNOSIS_14_DIM_ID,
+A.DIAGNOSIS_15_DIM_ID,
+A.DIAGNOSIS_16_DIM_ID,
+A.DIAGNOSIS_17_DIM_ID,
+A.DIAGNOSIS_18_DIM_ID,
+A.DIAGNOSIS_19_DIM_ID,
+A.DIAGNOSIS_20_DIM_ID,
+A.DIAGNOSIS_21_DIM_ID,
+A.DIAGNOSIS_22_DIM_ID,
+A.DIAGNOSIS_23_DIM_ID,
+A.DIAGNOSIS_24_DIM_ID,
+A.DIAGNOSIS_25_DIM_ID,
+A.Revenue_Code_Dim_Id,
+'HC' as Procedure_Qualifier,
+A.CPT_Code_Dim_Id,
+A.CPT_Modifier_Dim_Id,
+A.CPT_Modifier_2_Dim_Id,
+A.CPT_Modifier_3_Dim_Id,
+A.CPT_Modifier_4_Dim_Id,
+ltrim(A.DIAG_POINTER_1, '0')  as Diagnosis_Pointer_1,
+ltrim(A.DIAG_POINTER_2, '0')  as Diagnosis_Pointer_2,
+ltrim(A.DIAG_POINTER_3, '0')  as Diagnosis_Pointer_3,
+ltrim(A.DIAG_POINTER_4, '0')  as Diagnosis_Pointer_4,
+'RENDERING' as Provider_Type,
+M.Ndc_Code  as NDC,
+A.Quantity as Quantity,
+A.BILLED_AMT,
+A.PAID_NET_AMT ,                                         
+TO_CHAR( A.Check_Date,'YYYYMMDD') as Transaction_Date,
+A.MEMB_DIM_ID as Member_Identifier,
+D.LINE_OF_BUSINESS,
+A.SUB_LINE_CODE,
+A.COMPANY_DIM_ID,
+TO_CHAR(A.SEQ_CLAIM_ID) AS SEQ_CLAIM_ID
+FROM DW.FACT_CLAIM A
+INNER JOIN seq ON A.SEQ_CLAIM_ID=seq.SEQ_CLAIM_ID
+  INNER JOIN DW.DIM_MEMBER B ON A.MEMB_DIM_ID = B.MEMB_DIM_ID
+  INNER JOIN DW.DIM_LINE_OF_BUSINESS D ON A.LINE_OF_BUSINESS_DIM_ID = D.LINE_OF_BUSINESS_DIM_ID 
+  --INNER JOIN DW.DIM_CLAIM_STATUS E ON A.CLAIM_STATUS_DIM_ID =E.CLAIM_STATUS_DIM_ID
+  INNER JOIN DW.DIM_WHOLE_CLAIM_STATUS WCS ON  A.WHOLE_CLAIM_STATUS_DIM_ID = WCS.WHOLE_CLAIM_STATUS_DIM_ID
+  INNER JOIN DW.DIM_PLAN F ON A.PLAN_DIM_ID = F.PLAN_DIM_ID 
+  INNER JOIN DW.DIM_BILL_TYPE G ON A.BILL_TYPE_DIM_ID = G.BILL_TYPE_DIM_ID 
+  INNER JOIN DW.DIM_PLACE_OF_SVC H ON A.PLACE_OF_SVC_1_DIM_ID = H.PLACE_OF_SVC_DIM_ID
+  INNER JOIN DW.DIM_DRG_CODE I ON A.DRG_CODE_DIM_ID = I.DRG_CODE_DIM_ID 
+  INNER JOIN DW.DIM_SEVERITY_OF_ILLNESS J ON A.SOI_DIM_ID = J.SOI_DIM_ID
+  INNER JOIN DW.DIM_PROVIDER K ON A.PROV_DIM_ID = K.PROV_DIM_ID 
+  INNER JOIN DW.DIM_NDC_CODE M ON A.NDC_CODE_DIM_ID = M.NDC_CODE_DIM_ID
+WHERE A.claim_type_dim_id in (1,2,6) 
+AND A.COMPANY_DIM_ID in (576)
+AND D.LINE_OF_BUSINESS in ('VA80','VA10')
+
+Diagnosis Extract:
+
+select DIAGNOSIS_DIM_ID, DIAGNOSIS_CODE, case when ICD_VER_IND = '9' then 'BF' else 'ABF' end as ICD_VER_IND from DW.DIM_DIAGNOSIS
+
+Procedure Modifier Extract:
+
+select MODIFIER_DIM_ID, case when MODIFIER_CODE = 'N/A' then '' else MODIFIER_CODE end as MODIFIER_CODE from DW.DIM_PROCEDURE_MODIFIER
+
+Procedure Extract:
+
+select PROCEDURE_DIM_ID,  case when PROCEDURE_CODE = 'N/A' then '' else PROCEDURE_CODE end as PROCEDURE_CODE from DW.DIM_PROCEDURE_CODE

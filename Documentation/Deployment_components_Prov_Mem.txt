@@ -1,0 +1,45 @@
+Client/ Customer Name: uhcmcaid_statecode
+
+1) Branch Name:
+	SmartDB_Deploy_Prov_Mem_10232024:
+
+
+2) Main pipeline names:
+	Provider: uhcrqpdi-provider-monthly-clientID
+	Member: uhcrqpdi-member-monthly-clientID
+
+
+3) Sub-pipeline names:
+	prepared-to-jsonleaf-state-code (Added the customer parameter)
+	JSON-PROV-State (Added the customer parameter)
+	JSON-MEMBER-State (Added the customer parameter)
+
+4) Notebook names:
+
+	UHCRQ_Member_Extract (Updated the Date - 10122024)
+	UHCRQ_Provider_Extract (Updated the Date - 10122024)
+	DVU Data Reader test
+	DVU Data Transformer Test
+	DVU Data Writer test
+
+5) Dataset Name Member: Member_State_Lookup
+		Path: https://dlsoipdimaintest2.blob.core.windows.net/uhcmcaid/Configuration_Tables/Member/Member_ClientList_LOB.csv 
+
+6) Dataset Name Provider: Provider_State_Lookup
+		Path: https://dlsoipdimaintest2.blob.core.windows.net/uhcmcaid/Configuration_Tables/Provider/Provider_ClientList_LOB.csv 
+	
+6) Main Configuration names:
+	Provider: uhcrq_provider_monthly_loop_Config.json ****(Please follow below folder structure in stage and prod environments)****
+		Path: https://dlsoipdimaintest2.blob.core.windows.net/dvu/Configs/uhcmcaid/provider-monthly/uhcrq_provider_monthly_loop_Config_ClientID.json
+		
+	Member: uhcrq_member_master_Loop_Config.json ****(Please follow below folder structure in stage and prod environments)****
+		Path: https://dlsoipdimaintest2.blob.core.windows.net/dvu/Configs/uhcmcaid/member-monthly/uhcrq_member_master_Loop_Config_ClientID.json
+
+7) Transformation Configuration names:
+	Provider: DT_SmartDB_Provider_CDM_5.0_v11.7_Native.json****(Please follow below folder structure in stage and prod environments)****
+		Path: https://dlsoipdimaintest2.blob.core.windows.net/dvu/Configs/uhcmcaid/provider-monthly/transformations/DT_SmartDB_Provider_CDM_5.0_v12.1_Native.json
+		
+	Member: DT_SmartDB_Member_CDM_5.0_v11_Native.json ****(Please follow below folder structure in stage and prod environments)****
+		Path: https://dlsoipdimaintest2.blob.core.windows.net/dvu/Configs/uhcmcaid/member-monthly/transformations/DT_SmartDB_Member_CDM_5.0_v12.3_Native.json
+
+

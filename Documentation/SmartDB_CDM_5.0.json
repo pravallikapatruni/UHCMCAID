@@ -1,0 +1,4495 @@
+{
+    "dataObjects": [
+        {
+            "alias": "client-to-cdm.glossary.membership.domain",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "domain",
+                "queryExpression": "'MEMBER'",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.specAndVersion",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "specAndVersion",
+                "queryExpression": "'v5.0'",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.clientMasterId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "clientMasterId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.clientMasterName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "clientMasterName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.oiClientId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "oiClientId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.oiClientName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "oiClientName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.oiCorrelationId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "oiCorrelationId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.oiRunId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "oiRunId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.oiSourceFileNames",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "oiSourceFileNames",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.clientFileId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "clientFileId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.clientBatchId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "clientBatchId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.clientFileUsageIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "clientFileUsageIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.membershipRecordGuid",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "membershipRecordGuid",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.membershipRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "membershipRecordEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.membershipRecordTermDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "membershipRecordTermDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.membershipRecordUpdateDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "membershipRecordUpdateDate",
+                "queryExpression": "'CORNERSTONE'",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.membershipRecordDerivedKey",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "membershipRecordDerivedKey",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMasteringServiceIdentifier",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMasteringServiceIdentifier",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMasteringServiceTenant",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMasteringServiceTenant",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMasterId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMasterId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.insurerId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "insurerId",
+                "queryExpression": "Client ID",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.insurerName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "insurerName",
+                "queryExpression": "'client name'",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberId",
+                "queryExpression": "Subscriber ID",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberDependentCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberDependentCode",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberIdSourceSystem",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberIdSourceSystem",
+                "queryExpression": "Member ID Modifier",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.membersSubscriberRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "membersSubscriberRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.membersSubscriberRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "membersSubscriberRecordEffectiveDate",
+                "queryExpression": "ORIGINAL_EFFECTIVE_DATE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.membersSubscriberRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "membersSubscriberRecordExpirationDate",
+                "queryExpression": "MEMBER_LATEST_END_DATE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSubscriberId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSubscriberId",
+                "queryExpression": "SUBSCRIBER_ID",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMasterIdSubscriber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMasterIdSubscriber",
+                "queryExpression": "MEMB_DIM_ID",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberRelationshipToSubscriberCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberRelationshipToSubscriberCode",
+                "queryExpression": "'18'",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberRelationshipToSubscriberCodeClientNativeValue",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberRelationshipToSubscriberCodeClientNativeValue",
+                "queryExpression": "SUBSCRIBER_INDICATOR",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAltIdsRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAltIdsRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAltIdsRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAltIdsRecordEffectiveDate",
+                "queryExpression": "EFFECTIVE_DATE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAltIdsRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAltIdsRecordExpirationDate",
+                "queryExpression": "TERM_DATE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberClientMasterId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberClientMasterId",
+                "queryExpression": "DIAMOND_ID",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberHicn",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberHicn",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMbi",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMbi",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMcaidId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMcaidId",
+                "queryExpression": "MEDICAID_NO",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCcardId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCcardId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberDcardId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberDcardId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberRcardId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberRcardId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberUcardId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberUcardId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberDeidentifiedId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberDeidentifiedId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCmcal",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCmcal",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberQarrCin",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberQarrCin",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAltIdsClientFieldsSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAltIdsClientFieldsSequenceNumber",
+                "queryExpression": "'1'",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAltIdsClientFieldsLabel",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAltIdsClientFieldsLabel",
+                "queryExpression": "CONCAT(CUSTOM_+'client field name')",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAltIdsClientFieldsValue",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAltIdsClientFieldsValue",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAltIdsClientFieldsValueDescription",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAltIdsClientFieldsValueDescription",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberNameRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberNameRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberNameRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberNameRecordEffectiveDate",
+                "queryExpression": "ORIGINAL_EFFECTIVE_DATE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberNameRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberNameRecordExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberFirstName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberFirstName",
+                "queryExpression": "MEMB_FIRST_NAME",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMiddleName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMiddleName",
+                "queryExpression": "MEMB_MIDDLE_INITIAL",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberLastName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberLastName",
+                "queryExpression": "MEMB_LAST_NAME",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberLastNameSuffix",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberLastNameSuffix",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberGender",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberGender",
+                "queryExpression": "GENDER",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberGenderIdentity",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberGenderIdentity",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberDateOfBirth",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberDateOfBirth",
+                "queryExpression": "DOB",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberDateOfDeath",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberDateOfDeath",
+                "queryExpression": "DOD",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalRecordEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalRecordExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMaritalStatus",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMaritalStatus",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberTobaccoAndSubstanceStatusCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberTobaccoAndSubstanceStatusCode",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberHospiceFlag",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberHospiceFlag",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberLongTermInstitutionFlag",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberLongTermInstitutionFlag",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberStudentStatus",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberStudentStatus",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEducationLevel",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEducationLevel",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberRaceOrEthnicity",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberRaceOrEthnicity",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberRaceOrEthnicityDataSource",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberRaceOrEthnicityDataSource",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEthnicity",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEthnicity",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEthnicityDataSource",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEthnicityDataSource",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberLanguage",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberLanguage",
+                "queryExpression": "LANGUAGE_CODE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSpokenLanguage",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSpokenLanguage",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSpokenLanguageDataSource",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSpokenLanguageDataSource",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberWrittenLanguage",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberWrittenLanguage",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberWrittenLanguageDataSource",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberWrittenLanguageDataSource",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherLanguage",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherLanguage",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherLanguageDataSource",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherLanguageDataSource",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberFederalPovertyLevelRatio",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberFederalPovertyLevelRatio",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberLowIncomePeriodStartDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberLowIncomePeriodStartDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberLowIncomePeriodEndDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberLowIncomePeriodEndDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsSequenceNumber20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsSequenceNumber20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsLabel20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsLabel20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValue20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValue20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSupplementalClientFieldsValueDescription20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSupplementalClientFieldsValueDescription20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAddressRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAddressRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAddressRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAddressRecordEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAddressRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAddressRecordExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmail",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmail",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberDoNotEmailIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberDoNotEmailIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhoneNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhoneNumber",
+                "queryExpression": "HOME_PHONE_NUMBER",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberDoNotCallIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberDoNotCallIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAddressType",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAddressType",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAddressTypeClientDefinedValue",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAddressTypeClientDefinedValue",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberDoNotMailIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberDoNotMailIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberStreetAddress1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberStreetAddress1",
+                "queryExpression": "MEMB_ADDRESS_LINE_1",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberStreetAddress2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberStreetAddress2",
+                "queryExpression": "MEMB_ADDRESS_LINE_2",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCity",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCity",
+                "queryExpression": "MEMB_CITY",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberState",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberState",
+                "queryExpression": "MEMB_STATE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberZip",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberZip",
+                "queryExpression": "MEMB_ZIP",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCounty",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCounty",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCountry",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCountry",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAddressGeospatialLatitude",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAddressGeospatialLatitude",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberAddressGeospatialLongitude",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberAddressGeospatialLongitude",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingAddressEmail",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingAddressEmail",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingAddressDoNotEmailIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingAddressDoNotEmailIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingAddressPhoneNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingAddressPhoneNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingAddressDoNotCallIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingAddressDoNotCallIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingAddressDoNotMailIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingAddressDoNotMailIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingCity",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingCity",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingState",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingState",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingZip",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingZip",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingCounty",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingCounty",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingCountry",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingCountry",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingAddressGeospatialLatitude",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingAddressGeospatialLatitude",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingAddressGeospatialLongitude",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingAddressGeospatialLongitude",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalAddressEmail",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalAddressEmail",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalAddressDoNotEmailIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalAddressDoNotEmailIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalAddressPhoneNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalAddressPhoneNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalAddressDoNotCallIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalAddressDoNotCallIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalAddressDoNotMailIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalAddressDoNotMailIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalCity",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalCity",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalState",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalState",
+                "queryExpression": "Member State",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalZip",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalZip",
+                "queryExpression": "Member Postal Zone or Zip Code",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalCounty",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalCounty",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalCountry",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalCountry",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalAddressGeospatialLatitude",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalAddressGeospatialLatitude",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalAddressGeospatialLongitude",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalAddressGeospatialLongitude",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherAddressEmail",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherAddressEmail",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherAddressDoNotEmailIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherAddressDoNotEmailIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherAddressPhoneNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherAddressPhoneNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherAddressDoNotCallIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherAddressDoNotCallIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherAddressDoNotMailIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherAddressDoNotMailIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherCity",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherCity",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherState",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherState",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherZip",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherZip",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherCounty",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherCounty",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherCountry",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherCountry",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherAddressGeospatialLatitude",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherAddressGeospatialLatitude",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherAddressGeospatialLongitude",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherAddressGeospatialLongitude",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingStreetAddress1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingStreetAddress1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalStreetAddress1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalStreetAddress1",
+                "queryExpression": "Member Address1",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherStreetAddress1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherStreetAddress1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberMailingStreetAddress2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberMailingStreetAddress2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPhysicalStreetAddress2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPhysicalStreetAddress2",
+                "queryExpression": "Member Address2",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberOtherStreetAddress2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberOtherStreetAddress2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyRecordEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyRecordExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyOrganizationName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyOrganizationName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyFirstName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyFirstName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyLastName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyLastName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyRelationship",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyRelationship",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyRelationshipClientNativeValue",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyRelationshipClientNativeValue",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyPhoneNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyPhoneNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPowerOfAttorneyAlternatePhoneNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPowerOfAttorneyAlternatePhoneNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberHealthplanEnrollmentRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberHealthplanEnrollmentRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberHealthplanEnrollmentRecordGuid",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberHealthplanEnrollmentRecordGuid",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberHealthplanEnrollmentRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberHealthplanEnrollmentRecordEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberHealthplanEnrollmentRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberHealthplanEnrollmentRecordExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanInsurerId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanInsurerId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanInsurerPaymentSequence",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanInsurerPaymentSequence",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanContractId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanContractId",
+                "queryExpression": "PLAN_CODE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanSubplanId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanSubplanId",
+                "queryExpression": "LINE_OF_BUSINESS",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanAcaHiosPlanId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanAcaHiosPlanId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanLob",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanLob",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanLobClientNativeValue",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanLobClientNativeValue",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanPrimaryLob",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanPrimaryLob",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanMedicaidAidCategory",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanMedicaidAidCategory",
+                "queryExpression": "PROGRAM_TYPE_CODE",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanMedicaidAidCategoryClientNativeValue",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanMedicaidAidCategoryClientNativeValue",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanMedicareEntitlementCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanMedicareEntitlementCode",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanTerminationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanTerminationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanBenefitsCoverageElection",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanBenefitsCoverageElection",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanBenefitsEnrolledList",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanBenefitsEnrolledList",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanBenefitsEnrolledClientDefinedList",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanBenefitsEnrolledClientDefinedList",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.enrollmentMemberIsEmployeeOfHealthplanIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "enrollmentMemberIsEmployeeOfHealthplanIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.enrollmentMemberHraIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "enrollmentMemberHraIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.enrollmentMemberHsaIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "enrollmentMemberHsaIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.enrollmentAcaActivityIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "enrollmentAcaActivityIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.enrollmentAcaAptcOrCsrEligibilityCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "enrollmentAcaAptcOrCsrEligibilityCode",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.enrollmentPharmacyClaimAvailableIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "enrollmentPharmacyClaimAvailableIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.enrollmentMemberMcoId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "enrollmentMemberMcoId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.premiumMemberRate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "premiumMemberRate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.premiumMemberRatingArea",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "premiumMemberRatingArea",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.premiumMemberPolicyRerateMonth",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "premiumMemberPolicyRerateMonth",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.premiumCostShareReductionCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "premiumCostShareReductionCode",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.rqMemberCareManagementStatus",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "rqMemberCareManagementStatus",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.rqEcdsDataAvailableForMember",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "rqEcdsDataAvailableForMember",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsSequenceNumber20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsSequenceNumber20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsLabel20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsLabel20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValue20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValue20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.healthplanEnrollmentClientFieldsValueDescription20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "healthplanEnrollmentClientFieldsValueDescription20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupRecordEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupRecordExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerMasterGroupId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerMasterGroupId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerMasterGroupName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerMasterGroupName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerSubgroupId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerSubgroupId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerSubgroupName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerSubgroupName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerTaxIdNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerTaxIdNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerIndustryClassificationId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerIndustryClassificationId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerSize",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerSize",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerContactPhoneNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerContactPhoneNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmploymentStatusIndicator",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmploymentStatusIndicator",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmploymentStatusEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmploymentStatusEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmploymentStatusExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmploymentStatusExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupClientFieldsSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupClientFieldsSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupClientFieldsLabel",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupClientFieldsLabel",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupClientFieldsValue",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupClientFieldsValue",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupClientFieldsValueDescription",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupClientFieldsValueDescription",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupTypeLevel1Code",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupTypeLevel1Code",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupTypeLevel1Description",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupTypeLevel1Description",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupTypeLevel2Code",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupTypeLevel2Code",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupTypeLevel2Description",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupTypeLevel2Description",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupTypeLevel3Code",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupTypeLevel3Code",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberEmployerGroupTypeLevel3Description",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberEmployerGroupTypeLevel3Description",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPcpRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPcpRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPcpRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPcpRecordEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPcpRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPcpRecordExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderNpi",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderNpi",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderGroupId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderGroupId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderGroupTin",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderGroupTin",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderAssignmentStartDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderAssignmentStartDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderAssignmentEndDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderAssignmentEndDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderAcoSharedRiskStatusLevel1Code",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderAcoSharedRiskStatusLevel1Code",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderAcoSharedRiskStatusLevel1Description",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderAcoSharedRiskStatusLevel1Description",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderAcoSharedRiskStatusLevel2Code",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderAcoSharedRiskStatusLevel2Code",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderAcoSharedRiskStatusLevel2Description",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderAcoSharedRiskStatusLevel2Description",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderAcoSharedRiskStatusLevel3Code",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderAcoSharedRiskStatusLevel3Code",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderAcoSharedRiskStatusLevel3Description",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderAcoSharedRiskStatusLevel3Description",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderClientFieldsSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderClientFieldsSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderClientFieldsLabel",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderClientFieldsLabel",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderClientFieldsValue",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderClientFieldsValue",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberPrimaryCareProviderClientFieldsValueDescription",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberPrimaryCareProviderClientFieldsValueDescription",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobRecordSequenceNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobRecordSequenceNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobRecordGuid",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobRecordGuid",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobRecordEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobRecordEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobRecordExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobRecordExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberSsn",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberSsn",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherInsurerMemberId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherInsurerMemberId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherInsurerId",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherInsurerId",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherInsurerTin",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherInsurerTin",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherInsurerName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherInsurerName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherInsurerPaymentSequence",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherInsurerPaymentSequence",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanType",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanType",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanMedicareTypeCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanMedicareTypeCode",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanMedicareEntitlementCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanMedicareEntitlementCode",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanCoverageElection",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanCoverageElection",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanRegion",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanRegion",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanState",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanState",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanPolicyNumber",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanPolicyNumber",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanPolicyName",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanPolicyName",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanStartDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanStartDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanEndDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanEndDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.otherHealthplanVerificationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "otherHealthplanVerificationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobraQualifyingCode",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobraQualifyingCode",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobraCoverageEffectiveDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobraCoverageEffectiveDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobraCoverageExpirationDate",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobraCoverageExpirationDate",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription1",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription1",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription2",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription2",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription3",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription3",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription4",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription4",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription5",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription5",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription6",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription6",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription7",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription7",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription8",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription8",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription9",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription9",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription10",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription10",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription11",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription11",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription12",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription12",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription13",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription13",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription14",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription14",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription15",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription15",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription16",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription16",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription17",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription17",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription18",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription18",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription19",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription19",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsSequenceNumber20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsSequenceNumber20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsLabel20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsLabel20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValue20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValue20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        },
+        {
+            "alias": "client-to-cdm.glossary.membership.memberCobClientFieldsValueDescription20",
+            "functionName": "dataTransformation",
+            "functionParameters": {
+                "columnArray": "memberCobClientFieldsValueDescription20",
+                "queryExpression": "''",
+                "replaceColumnNameInQueryExpression": "false"
+            }
+        }
+    ]
+}

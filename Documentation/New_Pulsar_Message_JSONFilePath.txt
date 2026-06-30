@@ -1,0 +1,201 @@
+uhcmcaid-mn/lab-weekly/1733857566417/1/uhcmcaid-mn_cdm_lab.Json/
+
+https://dlsoipdicdmstage.blob.core.windows.net/uhcmcaid-va/lab-weekly/1740173875691/1/Json/
+
+{
+    "functionName": "pulsarNotificationFunc",
+    "body": "{\n    \"chase_process_id\":\"5974c167-a45f-4b05-8f43-6edd4f4efa53\",\n    
+					\"correlation_id\":\"1740173875691\",\n    
+					\"batch_start_time\":\"20250221153755\",\n    
+					\"run_id\":\"1\",\n    
+					\"customer_name\":\"uhcmcaid-va\",\n    
+					\"file_type\":\"lab-weekly\",\n\t
+					\"json_file_path\": \"abfss://uhcmcaid-va@dlsoipdicdmstage.dfs.core.windows.net/lab-weekly//1740173875691/1/Json\",\n\t
+					\"parquet_file_path\": \"\",\n    
+					\"inputFile_RecordCount\": \"342999\",\n   
+					\"outputFile_RecordCount\": \"342999\",\n    
+					\"cdm_version\":\"v5.0\",\n   
+					\"drts_client_name\":\"\",\n    
+					\"drts_client_id\":\"\",\n    
+					\"drts_contract_id\":\"\",\n    
+					\"paid_date\":\"\"\n}\n ",
+
+}
+
+
+/dbfs/mnt/dvu/Configs/ibcpdi/member-master-monthly/ibcpdi-postpay-member-master-config.json
+
+
+
+        {
+            "pipelineName": "run_metrics",
+            "nodeName": "RM_Run_Metrics_JSON",
+            "json": {
+                "inputFilePath": "{{{containerDataAddress}}}{{{envName}}}.dfs.core.windows.net/member-master-monthly/{{{correlationId}}}/raw/",
+                "outputFilePath": "{{{containerCDM}}}{{{envName}}}.dfs.core.windows.net/member-master-monthly/{{{correlationId}}}/{{{runId}}}/{{{customerName}}}_cdm_{{{pipelineDomain}}}.json"
+            }
+        }
+		
+	
+        {
+            "pipelineName": "run_metrics",
+            "nodeName": "RM_Run_Metrics_JSON",
+            "json": {
+                "inputFilePath": "abfss://ibcpdi@dlsoipdimaintest2.dfs.core.windows.net/member-master-monthly/{{{correlationId}}}/raw/",
+                "outputFilePath": "abfss://ibcpdi@dlsoipdicdmtest2.dfs.core.windows.net/member-master-monthly/{{{correlationId}}}/{{{runId}}}/Json/"
+																				ibcpdi/member-master-monthly/{{{correlationId}}}/{{{runId}}}/Json/
+            }
+        }
+
+
+
+	
+		
+		    "parameterMap":
+    {
+        "customerName": "ibcpdi",
+        "pipelineDomain": "member",
+        "containerDataAddress":"abfss://ibcpdi@dlsoipdimain",
+		"containerDataAddress2":".dfs.core.windows.net",
+        "mountConfigsPath": "/dbfs/mnt/dvu/Configs",
+		"pathConfigs": "/dbfs/mnt/dvu/Configs/ibcpdi/",
+		"containerCDM": "abfss://ibcpdi@dlsoipdicdm",
+        "nameOfRawFile": "*IBC*.txt",
+		"dbtable": "MEMBER",
+	    "dbtableManifest": "RAW_MANIFEST",
+        "sfURL": "uhgdwaas.east-us-2.azure.snowflakecomputing.com",
+        "sfSchema": "RAW",
+		"snowflakeEnvName": "DEV",
+        "sfSchemaManifest": "OIPDI"
+    },
+	
+	265
+	1288
+	
+	
+	pdi-sf-pw
+	
+	
+New:
+val sfOptions = Map(
+  "sfUrl" -> "uhgdwaas.east-us-2.azure.snowflakecomputing.com",
+  "sfUser" -> "pdi_sf_prod@optum.com",
+  "sfPassword" -> dbutils.secrets.get("keyvault-managed", "pdi-sf-pw"),
+  "sfDatabase" -> "SMR_PRD_RPT_DB",
+  "sfSchema" -> "DW",
+  "sfWarehouse" -> "SMR_PRD_CS_ACT_M_WH",
+  "sfRole" -> "AR_PRD_PDI_SF_PROD_OPTUM_ROLE"
+)
+
+
+Old:
+val sfOptions = Map(
+  "sfUrl" -> "uhgdwaas.east-us-2.azure.snowflakecomputing.com",
+  "sfUser" -> "pdi_sf_prod@optum.com",
+  "sfPassword" -> "em??mSm^Y@4T_m1",
+  "sfDatabase" -> "SMR_PRD_RPT_DB",
+  "sfSchema" -> "DW",
+  "sfWarehouse" -> "SMR_PRD_CS_ACT_M_WH",
+  "sfRole" -> "AR_PRD_PDI_SF_PROD_OPTUM_ROLE"
+)
+
+
+claims run date:
+
+runDate
+01/25/2025
+02/08/2025
+02/15/2025
+02/24/2025
+
+
+
+VIEW_NAME=@{split(pipeline().parameters.pipeline, '-')[0]},
+"customer_name":"@{concat('uhcmcaid','-',toLower(item().State_Code))}",
+
+Logic:
+{
+    "name": "extractedPath",
+    "type": "String",
+    "value": 
+	"@{concat('uhcmcaid','-',toLower(item().State_Code),'/'),
+	concat(split(activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputPath, '/')[4], '/', 
+	split(pipeline().parameters.fullURL, '/')[5], '/', 
+	split(pipeline().parameters.fullURL, '/')[6], '/', 
+	split(pipeline().parameters.fullURL, '/')[7])}"
+}
+
+
+Old message:
+{
+    "chase_process_id":"@{item().processId}",
+    "correlation_id":"@{activity('VETO_Process').output.runOutput.correlationId}",
+    "batch_start_time":"@{activity('VETO_Process').output.runOutput.batchStartTime}",
+    "run_id":"@{activity('VETO_Process').output.runOutput.runId}",
+    "customer_name":"@{concat('uhcmcaid','-',toLower(item().State_Code))}",
+    "file_type":"@{pipeline().parameters.pipeline}",
+	"json_file_path": "@{concat('uhcmcaid','-',toLower(item().State_Code),'/'),
+	concat(split(activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputPath, '/')[4], '/', 
+	split(activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputPath, '/')[5], '/', 
+	split(activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputPath, '/')[6], '/', 
+	split(activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputPath, '/')[7])}",
+	"parquet_file_path": "",
+    "inputFile_RecordCount": "@{activity('Input_Entity_Count').output.runOutput.inputEntityCount}",
+    "outputFile_RecordCount": "@{activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputFileRecordCount}",
+    "cdm_version":"@{pipeline().parameters.cdmVersion}",
+    "drts_client_name":"",
+    "drts_client_id":"",
+    "drts_contract_id":"",
+    "paid_date":""
+}
+
+
+New message:
+
+{
+    "chase_process_id":"@{item().processId}",
+    "correlation_id":"@{activity('VETO_Process').output.runOutput.correlationId}",
+    "batch_start_time":"@{activity('VETO_Process').output.runOutput.batchStartTime}",
+    "run_id":"@{activity('VETO_Process').output.runOutput.runId}",
+    "customer_name":"@{concat('uhcmcaid','-',toLower(item().State_Code))}",
+    "file_type":"@{pipeline().parameters.pipeline}",
+	"json_file_path": "@{activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputPath}",
+	"parquet_file_path": "",
+    "inputFile_RecordCount": "@{activity('Input_Entity_Count').output.runOutput.inputEntityCount}",
+    "outputFile_RecordCount": "@{activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputFileRecordCount}",
+    "cdm_version":"@{pipeline().parameters.cdmVersion}",
+    "drts_client_name":"",
+    "drts_client_id":"",
+    "drts_contract_id":"",
+    "paid_date":""
+}
+
+
+::::::::::::::::FINAL SOLUTION:::::::::::::::::
+
+Notes:
+customer: @{concat('uhcmcaid','-',toLower(item().State_Code))}
+
+Example:
+uhcmcaid-az/member-monthly/1740093519460/1/json/
+customer/pipeline/correlationId/runId/outFileType/
+
+
+
+{
+    "chase_process_id":"@{item().processId}",
+    "correlation_id":"@{activity('VETO_Process').output.runOutput.correlationId}",
+    "batch_start_time":"@{activity('VETO_Process').output.runOutput.batchStartTime}",
+    "run_id":"@{activity('VETO_Process').output.runOutput.runId}",
+    "customer_name":"@{concat('uhcmcaid','-',toLower(item().State_Code))}",
+    "file_type":"@{pipeline().parameters.pipeline}",
+	"json_file_path": "@{activity('Input_Entity_Count').output.runOutput.outputFilePath}",
+	"parquet_file_path": "",
+    "inputFile_RecordCount": "@{activity('Input_Entity_Count').output.runOutput.inputEntityCount}",
+    "outputFile_RecordCount": "@{activity('Run_Metrics_OIPDI_Json').output.pipelineReturnValue.metricsOutput.outputFileRecordCount}",
+    "cdm_version":"@{pipeline().parameters.cdmVersion}",
+    "drts_client_name":"",
+    "drts_client_id":"",
+    "drts_contract_id":"",
+    "paid_date":""
+}
